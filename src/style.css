@@ -164,6 +164,10 @@ h1 { font-size: clamp(2rem, 5.4vw, 2.68rem); line-height: 1.04; letter-spacing: 
 .experience-row h3 { font-size: 1.19rem; line-height: 1.25; }
 .experience-row p { margin-top: 3px; color: var(--muted); }
 .experience-row > p { text-align: right; font-size: .88rem; }
+.company-link { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; }
+.company-link:hover, .company-link:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.company-favicon { width: 18px; height: 18px; border-radius: 4px; object-fit: contain; opacity: 0; transform: translateX(-4px) scale(.9); transition: opacity .15s ease, transform .15s ease; pointer-events: none; }
+.company-link:hover .company-favicon, .company-link:focus-visible .company-favicon { opacity: 1; transform: translateX(0) scale(1); }
 .work-list { display: grid; gap: 20px; }
 .entry-details { margin: 4px 0 0; padding-left: 1.2em; color: var(--muted); }
 .entry-details li + li { margin-top: 4px; }
