@@ -24,8 +24,49 @@ themeToggle.addEventListener('click', () => {
   } catch {
     // Theme selection remains active for this page.
   }
-  updateTheme();
+  const applyTheme = () => updateTheme();
+  if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const rect = themeToggle.getBoundingClientRect();
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const endRadius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    const transition = document.startViewTransition(applyTheme);
+    transition.ready.then(() => {
+      document.documentElement.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`] },
+        { duration: 500, easing: 'cubic-bezier(.22, 1, .36, 1)', pseudoElement: '::view-transition-new(root)' }
+      );
+    });
+  } else {
+    document.documentElement.classList.add('theme-transition');
+    applyTheme();
+    window.setTimeout(() => document.documentElement.classList.remove('theme-transition'), 500);
+  }
 });
+
+if (window.matchMedia('(pointer: fine) and (hover: hover)').matches) {
+  const cursor = document.createElement('div');
+  cursor.className = 'custom-cursor';
+  cursor.setAttribute('aria-hidden', 'true');
+  const cursorImg = document.createElement('img');
+  cursorImg.src = '/cursor-circuit.png';
+  cursorImg.alt = '';
+  cursor.appendChild(cursorImg);
+  document.body.appendChild(cursor);
+  document.documentElement.classList.add('has-custom-cursor');
+
+  document.addEventListener('mousemove', (e) => {
+    cursor.style.transform = `translate3d(${e.clientX - 3}px, ${e.clientY - 2}px, 0)`;
+    cursor.classList.add('is-visible');
+    const target = e.target instanceof Element ? e.target : null;
+    const isInteractive = Boolean(target?.closest('a, button, summary'));
+    const isNavLink = Boolean(target?.closest('.site-nav a'));
+    cursorImg.src = isInteractive ? '/cursor-circuit-link.png' : '/cursor-circuit.png';
+    cursor.classList.toggle('is-nav-hover', isNavLink);
+  });
+
+  document.addEventListener('mouseleave', () => cursor.classList.remove('is-visible'));
+}
 themePreference.addEventListener('change', updateTheme);
 updateTheme();
 

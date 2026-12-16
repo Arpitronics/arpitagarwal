@@ -343,7 +343,20 @@ body:has(dialog[open]) { overflow: hidden; }
 @media (pointer: fine) and (hover: hover) {
   body { cursor: url("/cursor-circuit.png") 3 2, auto; }
   :is(a, button, summary):not(:disabled) { cursor: url("/cursor-circuit-link.png") 3 2, pointer; }
+  html.has-custom-cursor body,
+  html.has-custom-cursor :is(a, button, summary):not(:disabled) { cursor: none; }
+  .custom-cursor { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; opacity: 0; transition: opacity .2s ease; }
+  .custom-cursor.is-visible { opacity: 1; }
+  .custom-cursor img { display: block; width: 24px; height: 24px; transform-origin: 3px 2px; transition: transform 1.2s cubic-bezier(.22, 1, .36, 1); }
+  .custom-cursor.is-nav-hover img { transform: scale(1.85); }
 }
+
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after { transition: background-color .45s ease, color .45s ease, border-color .45s ease, fill .45s ease, stroke .45s ease !important; }
+::view-transition-old(root),
+::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { z-index: 9998; }
 
 @media (max-width: 730px) {
   [id] { scroll-margin-top: 76px; }
