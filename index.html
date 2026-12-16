@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Arpit Agarwal is a Computer Engineering student at Thapar Institute of Engineering &amp; Technology interested in software engineering, applied AI, and automation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Arpit Agarwal — Arpitronics" />
+    <meta property="og:description" content="Selected software, AI, and database projects by Arpit Agarwal." />
+    <meta name="theme-color" content="#f7f7f7" />
+    <link rel="icon" type="image/svg+xml" href="/profile-irene.svg" />
+    <title>Arpit Agarwal — Arpitronics</title>
+    <script>
+      let initialTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      try {
+        const storedTheme = localStorage.getItem('arpitronics-theme');
+        if (storedTheme === 'light' || storedTheme === 'dark') {
+          initialTheme = storedTheme;
+          document.documentElement.dataset.themeOverride = storedTheme;
+        }
+      } catch {}
+      document.documentElement.dataset.theme = initialTheme;
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v6m0-9v.01m4 9v-6m0 2.2a2 2 0 0 1 4 0V16"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2 9 9 0 1 0 20.8 13.1Z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h2.5c4.5 0 6 12 10.5 12h5m-4-4 4 4-4 4M3 18h2.5c2 0 3.2-2.2 4.5-4.8M14 7.5A3.3 3.3 0 0 1 16 6h5m-4-4 4 4-4 4"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4 4"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-7h16v7h-3M7 14h10v7H7zm10-3h.01"/></symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#blog">Blog</a>
+          <a href="#resume">Résumé</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button search-trigger" id="search-toggle" type="button" aria-label="Search portfolio" aria-keyshortcuts="Control+k Meta+k">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="search-keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span>
+          </button>
+          <button id="theme-toggle" class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+            <svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg>
+            <svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container main-content" tabindex="-1">
+      <section class="intro" id="home" aria-labelledby="intro-heading">
+        <div class="profile">
+          <img class="profile-avatar" src="/profile-irene.svg" width="88" height="88" alt="" />
+          <div>
+            <h1 id="intro-heading">Hi, I’m Arpit.</h1>
+            <p class="handle">Arpit Agarwal · Computer Engineering</p>
+          </div>
+        </div>
+        <p class="intro-copy">I’m a Computer Engineering student building software and exploring applied AI and automation.</p>
+        <p class="availability"><span aria-hidden="true"></span>Open to software and AI engineering opportunities</p>
+        <div class="intro-actions">
+          <a class="button secondary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <a class="button secondary" href="https://www.linkedin.com/in/arpitronics/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn <svg class="icon trailing" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="section-title"><h2 id="work-heading">Experience</h2></div>
+        <div class="work-list">
+          <article>
+            <div class="experience-row"><div><h3>iMocha</h3><p>Generative AI Intern</p></div><p>Jun 2026 – Aug 2026</p></div>
+            <ul class="entry-details"><li>Developed prompt workflows for long-form content generation, localization, and structured LLM outputs.</li><li>Evaluated and refined LLM responses through prompt engineering, quality assurance, and structured output validation.</li><li>Built a Playwright utility for QID search, content editing, review navigation, and workflow automation.</li><li>Automated routine content operations to reduce repetitive manual effort and improve review efficiency.</li></ul>
+          </article>
+          <article>
+            <div class="experience-row"><div><h3>InfoShore</h3><p>Software Engineering Intern</p></div><p>Jun 2025 – Jul 2025</p></div>
+            <ul class="entry-details"><li>Developed an internal project management dashboard using React and Chart.js.</li><li>Implemented role-based access control, analytics dashboards, and dynamic filtering to reduce manual reporting.</li><li>Designed a modular frontend using REST APIs to improve scalability and maintainability.</li><li>Optimized UI components to improve usability and speed up project tracking across teams.</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-title"><h2 id="projects-heading">Projects</h2></div>
+        <div class="project-grid">
+          <article class="project-card" id="project-nexus">
+            <img class="project-art" src="/projects/nexus.webp" alt="" width="960" height="540" loading="lazy" />
+            <div class="project-info">
+              <div class="project-title"><h3><button class="project-trigger" type="button" data-panel="nexus">Nexus</button></h3><span class="project-category">2026</span></div>
+              <p class="project-category">Enterprise Knowledge Retrieval</p>
+              <p>A hybrid retrieval pipeline that produces citation-based answers from enterprise documents.</p>
+              <ul class="project-tags" aria-label="Technologies"><li>BM25</li><li>Vector Search</li><li>RAG</li></ul>
+            </div>
+          </article>
+          <article class="project-card" id="project-hack-buddy">
+            <img class="project-art" src="/projects/hack-buddy.webp" alt="" width="960" height="540" loading="lazy" />
+            <div class="project-info">
+              <div class="project-title"><h3><button class="project-trigger" type="button" data-panel="hack-buddy">Hack-Buddy</button></h3><span class="project-category">2025</span></div>
+              <p class="project-category">Hackathon Collaboration</p>
+              <p>A platform for finding hackathons, forming teams, and managing projects together.</p>
+              <ul class="project-tags" aria-label="Technologies"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Supabase</li></ul>
+            </div>
+          </article>
+          <article class="project-card" id="project-health">
+            <img class="project-art" src="/projects/health.webp" alt="" width="960" height="540" loading="lazy" />
+            <div class="project-info">
+              <div class="project-title"><h3><button class="project-trigger" type="button" data-panel="health">Health Risk Prediction System</button></h3><span class="project-category">2025</span></div>
+              <p class="project-category">Machine Learning</p>
+              <p>Machine learning workflows for diabetes and high-risk pregnancy prediction.</p>
+              <ul class="project-tags" aria-label="Technologies"><li>PCA</li><li>SMOTE</li><li>Random Forest</li><li>XGBoost</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="blog" aria-labelledby="blog-heading">
+        <div class="section-title"><h2 id="blog-heading">Blog</h2></div>
+        <div class="article-list">
+          <button class="index-row" type="button" id="note-seeds" data-panel="note-seeds">
+            <span><strong>An avatar from a name</strong><small>How a seed makes an image repeatable.</small></span>
+            <span class="row-meta">Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </button>
+          <button class="index-row" type="button" id="note-signals" data-panel="note-signals">
+            <span><strong>Drawing a signal in the browser</strong><small>How frequency and amplitude change a trace.</small></span>
+            <span class="row-meta">Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </button>
+          <button class="index-row" type="button" id="note-theme" data-panel="note-theme">
+            <span><strong>Making a theme remember your choice</strong><small>How the site chooses and saves light or dark mode.</small></span>
+            <span class="row-meta">Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section" id="development" aria-labelledby="development-heading">
+        <div class="section-title"><h2 id="development-heading">Development</h2></div>
+        <div class="detail-list">
+          <button class="index-row" id="demo-avatars" type="button" data-panel="avatars">
+            <span><strong>Avatar Lab</strong><small>Generate and download a seeded DiceBear avatar.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <button class="index-row" id="demo-signal" type="button" data-panel="signal">
+            <span><strong>Signal Studio</strong><small>Explore waveforms in a browser oscilloscope.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+          <button class="index-row" id="demo-contrast" type="button" data-panel="contrast">
+            <span><strong>Contrast Lab</strong><small>Check the contrast between two colors.</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="section-title"><h2 id="about-heading">About</h2></div>
+        <div class="prose">
+          <p>I study Computer Engineering at Thapar Institute of Engineering &amp; Technology, where I enjoy breaking hard problems into simple, well-structured pieces.</p>
+          <p>My work spans software engineering and applied AI, from web applications and backend services to retrieval-augmented generation and machine learning. I’m interested in practical tools that automate repetitive work and make information easier to access.</p>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <div class="section-title"><h2 id="skills-heading">Skills</h2></div>
+        <dl class="skills-list">
+          <div><dt>Languages</dt><dd>C++, Python, SQL</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, MySQL, Supabase</dd></div>
+          <div><dt>AI / ML</dt><dd>Hugging Face Transformers, RAG, NLP</dd></div>
+          <div><dt>Tools</dt><dd>Playwright, REST APIs</dd></div>
+          <div><dt>Core CS</dt><dd>Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks</dd></div>
+        </dl>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-heading">
+        <div class="section-title"><h2 id="education-heading">Education</h2></div>
+        <article class="experience-row">
+          <div><h3>Thapar Institute of Engineering &amp; Technology</h3><p>Bachelor of Engineering in Computer Engineering</p><p>CGPA 8.27</p></div>
+          <p>Aug 2023 – Jun 2027</p>
+        </article>
+      </section>
+
+      <section class="section" id="certifications" aria-labelledby="certifications-heading">
+        <div class="section-title"><h2 id="certifications-heading">Certifications</h2></div>
+        <article>
+          <div class="experience-row"><div><h3>Accelerating End-to-End Data Science Workflows</h3><p>NVIDIA</p></div><p>2026</p></div>
+          <p class="prose">Built GPU-accelerated data science pipelines using RAPIDS, cuDF, and cuML for data processing, clustering, and machine learning.</p>
+        </article>
+      </section>
+
+      <section class="section" id="achievements" aria-labelledby="achievements-heading">
+        <div class="section-title"><h2 id="achievements-heading">Achievements</h2></div>
+        <ul class="entry-details"><li>Served as House Captain, leading student activities and coordinating teams across school events and competitions.</li><li>Ranked among the top teams in a college-wide hackathon for developing Hack-Buddy.</li></ul>
+      </section>
+
+      <section class="section resume" id="resume" aria-labelledby="resume-heading">
+        <div class="section-title"><h2 id="resume-heading">Résumé</h2></div>
+        <div class="resume-panel">
+          <div><h3>Arpit Agarwal</h3><p>Computer Engineering · Software and applied AI</p></div>
+          <div class="resume-actions">
+            <a class="button secondary" href="https://www.linkedin.com/in/arpitronics/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+            <button class="button secondary" id="print-profile" type="button">Print résumé <svg class="icon" aria-hidden="true"><use href="#i-print"/></svg></button>
+          </div>
+        </div>
+        <div class="print-only">
+          <p><a href="mailto:arpitagarwal.n36@gmail.com">arpitagarwal.n36@gmail.com</a> · <a href="tel:+918426068225">+91 8426068225</a> · <a href="https://www.linkedin.com/in/arpitronics/">linkedin.com/in/arpitronics</a></p>
+          <h3>Education</h3>
+        <article class="experience-row">
+          <div><h3>Thapar Institute of Engineering &amp; Technology</h3><p>Bachelor of Engineering in Computer Engineering</p><p>CGPA 8.27</p></div>
+          <p>Aug 2023 – Jun 2027</p>
+        </article>
+          <h3>Experience</h3>
+          <div class="print-entry"><h4>iMocha · Generative AI Intern · Jun 2026 – Aug 2026</h4><ul><li>Developed prompt workflows for long-form content generation, localization, and structured LLM outputs.</li><li>Evaluated and refined LLM responses through prompt engineering, quality assurance, and structured output validation.</li><li>Built a Playwright utility for QID search, content editing, review navigation, and workflow automation.</li><li>Automated routine content operations to reduce repetitive manual effort and improve review efficiency.</li></ul></div>
+          <div class="print-entry"><h4>InfoShore · Software Engineering Intern · Jun 2025 – Jul 2025</h4><ul><li>Developed an internal project management dashboard using React and Chart.js.</li><li>Implemented role-based access control, analytics dashboards, and dynamic filtering to reduce manual reporting.</li><li>Designed a modular frontend using REST APIs to improve scalability and maintainability.</li><li>Optimized UI components to improve usability and speed up project tracking across teams.</li></ul></div>
+          <h3>Projects</h3>
+          <div class="print-entry"><h4>Nexus · Enterprise Knowledge Retrieval · 2026</h4><ul><li>Designed the retrieval flow from document ingestion and chunking through hybrid BM25 and vector search, followed by cross-encoder reranking.</li><li>Combined lexical and semantic results using Reciprocal Rank Fusion (RRF) to improve context selection.</li><li>Connected the pipeline to an LLM for citation-based answers, keeping retrieved document context attached to generated responses.</li></ul></div>
+          <div class="print-entry"><h4>Hack-Buddy · Hackathon Collaboration · 2025</h4><ul><li>Built workflows for hackathon discovery, teammate matching, team formation, and collaborative project management.</li><li>Used React and Node.js with PostgreSQL to manage users, teams, projects, and collaboration data.</li><li>Added Supabase Auth, role-based permissions, and real-time team chat.</li><li>Connected the application through REST APIs and built dashboards for team creation, member management, and project tracking.</li></ul></div>
+          <div class="print-entry"><h4>Health Risk Prediction System · Machine Learning · 2025</h4><ul><li>Developed machine learning workflows to predict diabetes and high-risk pregnancy using healthcare datasets.</li><li>Cleaned and integrated datasets by handling missing values, invalid entries, and duplicates.</li><li>Scaled features and applied PCA and SMOTE to the training data to reduce dimensionality and address class imbalance.</li><li>Compared Random Forest and XGBoost using accuracy, precision, recall, F1-score, and ROC-AUC.</li><li>Selected XGBoost based on evaluation results and assessed performance with a confusion matrix and classification report.</li></ul></div>
+          <h3>Certifications</h3><p><strong>Accelerating End-to-End Data Science Workflows · NVIDIA · 2026</strong></p><p>Built GPU-accelerated data science pipelines using RAPIDS, cuDF, and cuML for data processing, clustering, and machine learning.</p>
+          <h3>Technical skills</h3>
+          <p><strong>Languages</strong> · C++, Python, SQL</p>
+          <p><strong>Databases</strong> · PostgreSQL, MySQL, Supabase</p>
+          <p><strong>AI / ML</strong> · Hugging Face Transformers, RAG, NLP</p>
+          <p><strong>Tools</strong> · Playwright, REST APIs</p>
+          <p><strong>Core CS</strong> · Data Structures &amp; Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Computer Networks</p>
+          <h3>Achievements</h3><ul><li>Served as House Captain, leading student activities and coordinating teams across school events and competitions.</li><li>Ranked among the top teams in a college-wide hackathon for developing Hack-Buddy.</li></ul>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="section-title"><h2 id="contact-heading">Contact</h2></div>
+        <p class="contact-copy">Let’s build something useful together.</p>
+        <p class="contact-links"><a href="mailto:arpitagarwal.n36@gmail.com">arpitagarwal.n36@gmail.com</a><a href="tel:+918426068225">+91 8426068225</a></p>
+        <a class="button secondary" href="https://www.linkedin.com/in/arpitronics/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <p class="footer-label">Navigate</p>
+            <nav class="footer-nav" aria-label="Footer navigation"><a href="#home">Home</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#blog">Blog</a><a href="#resume">Résumé</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+          </div>
+          <div>
+            <p class="footer-label">Connect</p>
+            <a class="button secondary" href="https://www.linkedin.com/in/arpitronics/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span id="copyright-year">2026</span> Arpit Agarwal</p>
+          <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <div class="dialog-header"><h2 id="search-title">Search portfolio</h2><form method="dialog"><button class="icon-button" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form></div>
+      <div class="dialog-content">
+        <label for="search-query">Find sections, projects, and notes</label>
+        <input type="search" id="search-query" autocomplete="off" autofocus />
+        <p class="search-status" id="search-status" role="status"></p>
+        <ul class="search-results" id="search-results"></ul>
+      </div>
+    </dialog>
+
+    <dialog id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <h2 id="dialog-title"></h2>
+        <form method="dialog"><button class="icon-button" aria-label="Close details" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      </div>
+      <div id="dialog-content" class="dialog-content"></div>
+    </dialog>
+
+    <template id="nexus-template">
+      <p>A hybrid retrieval pipeline that produces citation-based answers from enterprise documents.</p>
+      <ul class="entry-details"><li>Designed the retrieval flow from document ingestion and chunking through hybrid BM25 and vector search, followed by cross-encoder reranking.</li><li>Combined lexical and semantic results using Reciprocal Rank Fusion (RRF) to improve context selection.</li><li>Connected the pipeline to an LLM for citation-based answers, keeping retrieved document context attached to generated responses.</li></ul>
+    </template>
+
+    <template id="hack-buddy-template">
+      <p>A platform for finding hackathons, forming teams, and managing projects together.</p>
+      <ul class="entry-details"><li>Built workflows for hackathon discovery, teammate matching, team formation, and collaborative project management.</li><li>Used React and Node.js with PostgreSQL to manage users, teams, projects, and collaboration data.</li><li>Added Supabase Auth, role-based permissions, and real-time team chat.</li><li>Connected the application through REST APIs and built dashboards for team creation, member management, and project tracking.</li></ul>
+    </template>
+
+    <template id="health-template">
+      <p>Machine learning workflows for diabetes and high-risk pregnancy prediction.</p>
+      <ul class="entry-details"><li>Developed machine learning workflows to predict diabetes and high-risk pregnancy using healthcare datasets.</li><li>Cleaned and integrated datasets by handling missing values, invalid entries, and duplicates.</li><li>Scaled features and applied PCA and SMOTE to the training data to reduce dimensionality and address class imbalance.</li><li>Compared Random Forest and XGBoost using accuracy, precision, recall, F1-score, and ROC-AUC.</li><li>Selected XGBoost based on evaluation results and assessed performance with a confusion matrix and classification report.</li></ul>
+    </template>
+
+    <template id="avatars-template">
+      <p>Choose a style and enter a name. The same name and style always produce the same image.</p>
+      <div class="avatar-editor">
+        <div class="avatar-preview"><img alt="Generated avatar" width="144" height="144" /></div>
+        <div class="avatar-fields">
+          <label for="avatar-seed">Name or seed</label>
+          <input id="avatar-seed" type="text" value="arpitronics" maxlength="80" autocomplete="off" />
+          <label for="avatar-style">Style</label>
+          <select id="avatar-style"><option value="robot">Robot</option><option value="shapes">Shapes</option><option value="identicon">Identicon</option></select>
+        </div>
+      </div>
+      <div class="demo-actions">
+        <button class="button secondary" id="avatar-roll" type="button"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg> New seed</button>
+        <a id="avatar-download" class="button primary" download="arpitronics-avatar.svg"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download SVG</a>
+      </div>
+      <p class="demo-credit">Made with <a href="https://www.dicebear.com/" target="_blank" rel="noopener noreferrer">DiceBear</a>. Robot artwork by <a href="https://bottts.com/" target="_blank" rel="noopener noreferrer">Pablo Stanley</a>.</p>
+    </template>
+
+    <template id="signal-template">
+      <p>Change the shape, frequency, and amplitude to see how they affect the trace.</p>
+      <div class="scope-display">
+        <canvas id="scope-display" width="960" height="340" role="img" aria-label="Sine wave"></canvas>
+      </div>
+      <div class="wave-fields">
+        <div><label for="wave-type">Waveform</label><select id="wave-type"><option value="sine">Sine</option><option value="square">Square</option><option value="triangle">Triangle</option><option value="sawtooth">Sawtooth</option></select></div>
+        <div><label for="wave-frequency">Frequency <output id="frequency-value" for="wave-frequency">2 Hz</output></label><input id="wave-frequency" type="range" min="1" max="8" value="2" /></div>
+        <div><label for="wave-amplitude">Amplitude <output id="amplitude-value" for="wave-amplitude">65%</output></label><input id="wave-amplitude" type="range" min="10" max="100" value="65" /></div>
+      </div>
+    </template>
+    <template id="contrast-template">
+      <p>Pick a text color and a background color to check their contrast against WCAG AA thresholds.</p>
+      <div class="contrast-preview">Sample text</div>
+      <div class="contrast-fields">
+        <label for="contrast-text">Text color<input type="color" id="contrast-text" value="#28326b" /></label>
+        <label for="contrast-background">Background color<input type="color" id="contrast-background" value="#e7e9ff" /></label>
+      </div>
+      <div class="contrast-result" role="status"></div>
+    </template>
+
+    <template id="note-seeds-template">
+      <p>A DiceBear avatar starts with a seed and a style. The seed drives a repeatable sequence of choices, such as which eyes, mouth, or background to draw. Anyone using the same seed, style, and options gets the same avatar.</p>
+      <p>In Avatar Lab, names are processed in the browser. You can export the result as an SVG, which stays sharp when you resize it.</p>
+    </template>
+
+    <template id="note-signals-template">
+      <p>Signal Studio samples a waveform across a one-second window. Increasing the frequency fits more cycles into the same width. The amplitude sets how far the line moves above and below the center.</p>
+      <p>The Canvas renderer draws the grid and trace separately. That lets you change the waveform without changing the scale of the graph.</p>
+    </template>
+
+    <template id="note-theme-template">
+      <p>The portfolio follows your device’s color scheme on your first visit. If you flip the theme switch, the site saves your choice in this browser and uses it on the next visit.</p>
+      <p>A small script applies the saved theme before the stylesheet loads, so reloading in dark mode does not flash a light page.</p>
+    </template>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
